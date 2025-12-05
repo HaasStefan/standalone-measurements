@@ -1,0 +1,33 @@
+<div class="core-edit">
+  <app-card title="Edit Configuration" subtitle="Update system settings">
+    <form class="edit-form">
+      <app-form-field label="Configuration Name" [required]="true" [error]="errors.name">
+        <input type="text" [(ngModel)]="config.name" name="name" placeholder="Enter configuration name">
+      </app-form-field>
+
+      <app-form-field label="Type" [required]="true">
+        <select [(ngModel)]="config.type" name="type">
+          <option value="Config">Configuration</option>
+          <option value="Integration">Integration</option>
+          <option value="Security">Security</option>
+        </select>
+      </app-form-field>
+
+      <app-form-field label="Value" [required]="true" hint="Enter the configuration value">
+        <textarea [(ngModel)]="config.value" name="value" rows="4" placeholder="Enter configuration value"></textarea>
+      </app-form-field>
+
+      <app-form-field label="Status">
+        <label class="checkbox-label">
+          <input type="checkbox" [(ngModel)]="config.enabled" name="enabled">
+          Enabled
+        </label>
+      </app-form-field>
+
+      <div class="form-actions">
+        <app-button variant="success" (btnClick)="saveConfig()">Save Configuration</app-button>
+        <app-button variant="secondary" (btnClick)="cancel()">Cancel</app-button>
+      </div>
+    </form>
+  </app-card>
+</div>

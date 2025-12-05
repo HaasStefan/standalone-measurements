@@ -1,0 +1,49 @@
+.user-list {
+  padding: 20px;
+}
+
+.actions {
+  margin-bottom: 1rem;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.user-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.user-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.user-email {
+  font-size: 0.875rem;
+  color: #7f8c8d;
+}
+
+.user-role {
+  padding: 0.25rem 0.75rem;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.role-admin {
+  background-color: #e8f5e9;
+  color: #27ae60;
+}
+
+.role-user {
+  background-color: #e3f2fd;
+  color: #3498db;
+}
+
+.role-manager {
+  background-color: #fff3e0;
+  color: #f39c12;
+}

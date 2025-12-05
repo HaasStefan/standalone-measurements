@@ -1,0 +1,15 @@
+<button 
+  class="btn"
+  [class.btn-primary]="variant === 'primary'"
+  [class.btn-secondary]="variant === 'secondary'"
+  [class.btn-success]="variant === 'success'"
+  [class.btn-danger]="variant === 'danger'"
+  [class.btn-warning]="variant === 'warning'"
+  [class.btn-small]="size === 'small'"
+  [class.btn-medium]="size === 'medium'"
+  [class.btn-large]="size === 'large'"
+  [class.btn-full-width]="fullWidth"
+  [disabled]="disabled"
+  (click)="onClick()">
+  <ng-content></ng-content>
+</button>

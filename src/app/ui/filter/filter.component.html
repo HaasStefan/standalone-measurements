@@ -1,0 +1,16 @@
+<div class="filter-container">
+  <div class="search-box">
+    <input 
+      type="text" 
+      [(ngModel)]="searchTerm" 
+      (ngModelChange)="onSearchChange()"
+      [placeholder]="placeholder"
+      class="search-input"
+    />
+    <button *ngIf="searchTerm" (click)="clearSearch()" class="clear-button">✕</button>
+  </div>
+  
+  <div class="filter-actions" *ngIf="showFilters">
+    <ng-content select="[filters]"></ng-content>
+  </div>
+</div>

@@ -1,0 +1,46 @@
+.card {
+  background: white;
+  border-radius: 8px;
+  padding: 1.5rem;
+  transition: all 0.3s ease;
+}
+
+.card[data-elevation="low"] {
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+}
+
+.card[data-elevation="medium"] {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.card[data-elevation="high"] {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+}
+
+.card.hoverable:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+.card-header {
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.card-title {
+  margin: 0;
+  font-size: 1.25rem;
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+.card-subtitle {
+  margin: 0.5rem 0 0 0;
+  color: #7f8c8d;
+  font-size: 0.875rem;
+}
+
+.card-content {
+  color: #34495e;
+}

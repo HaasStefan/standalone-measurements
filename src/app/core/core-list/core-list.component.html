@@ -1,0 +1,26 @@
+<div class="core-list">
+  <app-card title="Core Settings" subtitle="System configuration and settings">
+    <div class="actions">
+      <app-button variant="primary" (btnClick)="addItem()">Add Configuration</app-button>
+    </div>
+    
+    <app-filter 
+      placeholder="Search settings..."
+      (searchChange)="onSearch($event)">
+    </app-filter>
+    
+    <app-list 
+      [items]="filteredItems"
+      (itemClick)="onItemClick($event)">
+      <ng-template #itemTemplate let-item>
+        <div class="core-item">
+          <div class="core-info">
+            <strong>{{ item.name }}</strong>
+            <span class="core-type">{{ item.type }}</span>
+          </div>
+          <span class="core-date">{{ item.lastModified }}</span>
+        </div>
+      </ng-template>
+    </app-list>
+  </app-card>
+</div>

@@ -1,0 +1,41 @@
+<div class="claims-edit">
+  <app-card title="Edit Claim" subtitle="Update claim information">
+    <form class="edit-form">
+      <app-form-field label="Claim Number" [required]="true" [error]="errors.claimNumber">
+        <input type="text" [(ngModel)]="claim.claimNumber" name="claimNumber" placeholder="CLM-2025-001">
+      </app-form-field>
+
+      <app-form-field label="Claimant" [required]="true" [error]="errors.claimant">
+        <input type="text" [(ngModel)]="claim.claimant" name="claimant" placeholder="Enter claimant name">
+      </app-form-field>
+
+      <div class="form-row">
+        <app-form-field label="Amount" [required]="true">
+          <input type="number" [(ngModel)]="claim.amount" name="amount" placeholder="0">
+        </app-form-field>
+
+        <app-form-field label="Date" [required]="true">
+          <input type="date" [(ngModel)]="claim.date" name="date">
+        </app-form-field>
+      </div>
+
+      <app-form-field label="Status" [required]="true">
+        <select [(ngModel)]="claim.status" name="status">
+          <option value="Pending">Pending</option>
+          <option value="Under Review">Under Review</option>
+          <option value="Approved">Approved</option>
+          <option value="Rejected">Rejected</option>
+        </select>
+      </app-form-field>
+
+      <app-form-field label="Description" hint="Provide details about the claim">
+        <textarea [(ngModel)]="claim.description" name="description" rows="4" placeholder="Enter claim description"></textarea>
+      </app-form-field>
+
+      <div class="form-actions">
+        <app-button variant="success" (btnClick)="saveClaim()">Save Claim</app-button>
+        <app-button variant="secondary" (btnClick)="cancel()">Cancel</app-button>
+      </div>
+    </form>
+  </app-card>
+</div>

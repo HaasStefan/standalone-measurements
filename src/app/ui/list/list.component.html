@@ -1,0 +1,23 @@
+<div class="list-container">
+  <div *ngIf="loading" class="loading">
+    <div class="spinner"></div>
+    <p>Loading...</p>
+  </div>
+  
+  <div *ngIf="!loading && items.length === 0" class="empty-state">
+    <p>{{ emptyMessage }}</p>
+  </div>
+  
+  <div *ngIf="!loading && items.length > 0" class="list">
+    <div *ngFor="let item of items; let i = index" 
+         class="list-item" 
+         (click)="onItemClick(item)">
+      <ng-container *ngIf="itemTemplate">
+        <ng-container *ngTemplateOutlet="itemTemplate; context: { $implicit: item, index: i }"></ng-container>
+      </ng-container>
+      <ng-container *ngIf="!itemTemplate">
+        {{ item | json }}
+      </ng-container>
+    </div>
+  </div>
+</div>

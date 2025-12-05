@@ -1,0 +1,29 @@
+.core-list {
+  padding: 20px;
+}
+
+.actions {
+  margin-bottom: 1rem;
+}
+
+.core-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.core-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.core-type {
+  font-size: 0.875rem;
+  color: #7f8c8d;
+}
+
+.core-date {
+  font-size: 0.875rem;
+  color: #95a5a6;
+}

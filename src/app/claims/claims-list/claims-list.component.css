@@ -1,0 +1,64 @@
+.claims-list {
+  padding: 20px;
+}
+
+.actions {
+  margin-bottom: 1rem;
+}
+
+.claim-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.claim-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.claim-claimant {
+  font-size: 0.875rem;
+  color: #7f8c8d;
+}
+
+.claim-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.5rem;
+}
+
+.claim-amount {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.claim-status {
+  padding: 0.25rem 0.75rem;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.status-pending {
+  background-color: #fff3e0;
+  color: #f39c12;
+}
+
+.status-approved {
+  background-color: #e8f5e9;
+  color: #27ae60;
+}
+
+.status-rejected {
+  background-color: #ffebee;
+  color: #e74c3c;
+}
+
+.status-under-review {
+  background-color: #e3f2fd;
+  color: #3498db;
+}

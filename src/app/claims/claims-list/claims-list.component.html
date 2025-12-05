@@ -1,0 +1,29 @@
+<div class="claims-list">
+  <app-card title="Claims" subtitle="Process and track claims">
+    <div class="actions">
+      <app-button variant="primary" (btnClick)="addClaim()">New Claim</app-button>
+    </div>
+    
+    <app-filter 
+      placeholder="Search claims..."
+      (searchChange)="onSearch($event)">
+    </app-filter>
+    
+    <app-list 
+      [items]="filteredClaims"
+      (itemClick)="onClaimClick($event)">
+      <ng-template #itemTemplate let-claim>
+        <div class="claim-item">
+          <div class="claim-info">
+            <strong>{{ claim.claimNumber }}</strong>
+            <span class="claim-claimant">{{ claim.claimant }}</span>
+          </div>
+          <div class="claim-meta">
+            <span class="claim-amount">${{ claim.amount.toLocaleString() }}</span>
+            <span class="claim-status" [class]="'status-' + claim.status.toLowerCase().replace(' ', '-')">{{ claim.status }}</span>
+          </div>
+        </div>
+      </ng-template>
+    </app-list>
+  </app-card>
+</div>

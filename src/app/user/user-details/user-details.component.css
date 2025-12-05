@@ -1,0 +1,69 @@
+.user-details {
+  padding: 20px;
+  max-width: 800px;
+}
+
+.details-content {
+  margin-bottom: 2rem;
+}
+
+.detail-row {
+  display: flex;
+  padding: 1rem 0;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.detail-row:last-child {
+  border-bottom: none;
+}
+
+.detail-label {
+  font-weight: 600;
+  color: #2c3e50;
+  width: 150px;
+  flex-shrink: 0;
+}
+
+.detail-value {
+  color: #34495e;
+  flex: 1;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 12px;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.role-admin {
+  background-color: #e8f5e9;
+  color: #27ae60;
+}
+
+.role-user {
+  background-color: #e3f2fd;
+  color: #3498db;
+}
+
+.role-manager {
+  background-color: #fff3e0;
+  color: #f39c12;
+}
+
+.status-active {
+  background-color: #e8f5e9;
+  color: #27ae60;
+}
+
+.status-inactive {
+  background-color: #ffebee;
+  color: #e74c3c;
+}
+
+.actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}

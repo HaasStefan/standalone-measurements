@@ -1,0 +1,29 @@
+<div class="contracts-list">
+  <app-card title="Contracts" subtitle="View and manage contracts">
+    <div class="actions">
+      <app-button variant="primary" (btnClick)="addContract()">New Contract</app-button>
+    </div>
+    
+    <app-filter 
+      placeholder="Search contracts..."
+      (searchChange)="onSearch($event)">
+    </app-filter>
+    
+    <app-list 
+      [items]="filteredContracts"
+      (itemClick)="onContractClick($event)">
+      <ng-template #itemTemplate let-contract>
+        <div class="contract-item">
+          <div class="contract-info">
+            <strong>{{ contract.name }}</strong>
+            <span class="contract-client">{{ contract.client }}</span>
+          </div>
+          <div class="contract-meta">
+            <span class="contract-value">${{ contract.value.toLocaleString() }}</span>
+            <span class="contract-status" [class]="'status-' + contract.status.toLowerCase()">{{ contract.status }}</span>
+          </div>
+        </div>
+      </ng-template>
+    </app-list>
+  </app-card>
+</div>

@@ -1,0 +1,33 @@
+<div class="user-edit">
+  <app-card title="Edit User" subtitle="Update user information">
+    <form class="edit-form">
+      <app-form-field label="Name" [required]="true" [error]="errors.name">
+        <input type="text" [(ngModel)]="user.name" name="name" placeholder="Enter user name">
+      </app-form-field>
+
+      <app-form-field label="Email" [required]="true" [error]="errors.email" hint="Valid email address required">
+        <input type="email" [(ngModel)]="user.email" name="email" placeholder="Enter email address">
+      </app-form-field>
+
+      <app-form-field label="Role" [required]="true">
+        <select [(ngModel)]="user.role" name="role">
+          <option value="Admin">Admin</option>
+          <option value="Manager">Manager</option>
+          <option value="User">User</option>
+        </select>
+      </app-form-field>
+
+      <app-form-field label="Status">
+        <label class="checkbox-label">
+          <input type="checkbox" [(ngModel)]="user.active" name="active">
+          Active
+        </label>
+      </app-form-field>
+
+      <div class="form-actions">
+        <app-button variant="primary" (btnClick)="saveUser()">Save User</app-button>
+        <app-button variant="secondary" (btnClick)="cancel()">Cancel</app-button>
+      </div>
+    </form>
+  </app-card>
+</div>

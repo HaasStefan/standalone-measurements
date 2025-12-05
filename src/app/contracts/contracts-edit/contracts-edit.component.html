@@ -1,0 +1,40 @@
+<div class="contracts-edit">
+  <app-card title="Edit Contract" subtitle="Update contract details">
+    <form class="edit-form">
+      <app-form-field label="Contract Name" [required]="true" [error]="errors.name">
+        <input type="text" [(ngModel)]="contract.name" name="name" placeholder="Enter contract name">
+      </app-form-field>
+
+      <app-form-field label="Client" [required]="true" [error]="errors.client">
+        <input type="text" [(ngModel)]="contract.client" name="client" placeholder="Enter client name">
+      </app-form-field>
+
+      <app-form-field label="Contract Value" [required]="true">
+        <input type="number" [(ngModel)]="contract.value" name="value" placeholder="0">
+      </app-form-field>
+
+      <div class="form-row">
+        <app-form-field label="Start Date" [required]="true">
+          <input type="date" [(ngModel)]="contract.startDate" name="startDate">
+        </app-form-field>
+
+        <app-form-field label="End Date" [required]="true">
+          <input type="date" [(ngModel)]="contract.endDate" name="endDate">
+        </app-form-field>
+      </div>
+
+      <app-form-field label="Status" [required]="true">
+        <select [(ngModel)]="contract.status" name="status">
+          <option value="Pending">Pending</option>
+          <option value="Active">Active</option>
+          <option value="Expired">Expired</option>
+        </select>
+      </app-form-field>
+
+      <div class="form-actions">
+        <app-button variant="success" (btnClick)="saveContract()">Save Contract</app-button>
+        <app-button variant="secondary" (btnClick)="cancel()">Cancel</app-button>
+      </div>
+    </form>
+  </app-card>
+</div>

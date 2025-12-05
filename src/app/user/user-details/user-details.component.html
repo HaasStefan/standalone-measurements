@@ -1,0 +1,48 @@
+<div class="user-details">
+  <app-card title="User Details" subtitle="View user information">
+    <div class="details-content">
+      <div class="detail-row">
+        <span class="detail-label">ID:</span>
+        <span class="detail-value">{{ user.id }}</span>
+      </div>
+      
+      <div class="detail-row">
+        <span class="detail-label">Name:</span>
+        <span class="detail-value">{{ user.name }}</span>
+      </div>
+      
+      <div class="detail-row">
+        <span class="detail-label">Email:</span>
+        <span class="detail-value">{{ user.email }}</span>
+      </div>
+      
+      <div class="detail-row">
+        <span class="detail-label">Role:</span>
+        <span class="detail-value badge" [class]="'role-' + user.role.toLowerCase()">{{ user.role }}</span>
+      </div>
+      
+      <div class="detail-row">
+        <span class="detail-label">Status:</span>
+        <span class="detail-value badge" [class]="user.active ? 'status-active' : 'status-inactive'">
+          {{ user.active ? 'Active' : 'Inactive' }}
+        </span>
+      </div>
+      
+      <div class="detail-row">
+        <span class="detail-label">Created At:</span>
+        <span class="detail-value">{{ user.createdAt }}</span>
+      </div>
+      
+      <div class="detail-row">
+        <span class="detail-label">Last Login:</span>
+        <span class="detail-value">{{ user.lastLogin }}</span>
+      </div>
+    </div>
+    
+    <div class="actions">
+      <app-button variant="primary" (btnClick)="editUser()">Edit User</app-button>
+      <app-button variant="danger" (btnClick)="deleteUser()">Delete User</app-button>
+      <app-button variant="secondary" (btnClick)="back()">Back to List</app-button>
+    </div>
+  </app-card>
+</div>
