@@ -1,7 +1,13 @@
 import { Component } from '@angular/core';
+import { CardComponent } from '../../ui/card/card.component';
+import { ListComponent } from '../../ui/list/list.component';
+import { FilterComponent } from '../../ui/filter/filter.component';
+import { ButtonComponent } from '../../ui/button/button.component';
 
 @Component({
   selector: 'app-claims-list',
+  standalone: true,
+  imports: [CardComponent, ListComponent, FilterComponent, ButtonComponent],
   templateUrl: './claims-list.component.html',
   styleUrls: ['./claims-list.component.css']
 })

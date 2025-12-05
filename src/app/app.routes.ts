@@ -7,91 +7,57 @@ export const routes: Routes = [
   
   // User routes
   { 
-    path: 'users', 
-    loadChildren: () => import('./user/user.module').then(m => m.UserModule)
+    path: 'users/list', 
+    loadComponent: () => import('./user/user-list/user-list.component').then(m => m.UserListComponent)
+  },
+  { 
+    path: 'users/edit', 
+    loadComponent: () => import('./user/user-edit/user-edit.component').then(m => m.UserEditComponent)
+  },
+  { 
+    path: 'users/details', 
+    loadComponent: () => import('./user/user-details/user-details.component').then(m => m.UserDetailsComponent)
   },
   
   // Contracts routes
   { 
-    path: 'contracts', 
-    loadChildren: () => import('./contracts/contracts.module').then(m => m.ContractsModule)
+    path: 'contracts/list', 
+    loadComponent: () => import('./contracts/contracts-list/contracts-list.component').then(m => m.ContractsListComponent)
+  },
+  { 
+    path: 'contracts/edit', 
+    loadComponent: () => import('./contracts/contracts-edit/contracts-edit.component').then(m => m.ContractsEditComponent)
+  },
+  { 
+    path: 'contracts/details', 
+    loadComponent: () => import('./contracts/contracts-details/contracts-details.component').then(m => m.ContractsDetailsComponent)
   },
   
   // Claims routes
   { 
-    path: 'claims', 
-    loadChildren: () => import('./claims/claims.module').then(m => m.ClaimsModule)
+    path: 'claims/list', 
+    loadComponent: () => import('./claims/claims-list/claims-list.component').then(m => m.ClaimsListComponent)
+  },
+  { 
+    path: 'claims/edit', 
+    loadComponent: () => import('./claims/claims-edit/claims-edit.component').then(m => m.ClaimsEditComponent)
+  },
+  { 
+    path: 'claims/details', 
+    loadComponent: () => import('./claims/claims-details/claims-details.component').then(m => m.ClaimsDetailsComponent)
   },
   
   // Core routes
   { 
-    path: 'core', 
-    loadChildren: () => import('./core/core.module').then(m => m.CoreModule)
+    path: 'core/list', 
+    loadComponent: () => import('./core/core-list/core-list.component').then(m => m.CoreListComponent)
   },
-  
-  // Products routes
   { 
-    path: 'products', 
-    loadChildren: () => import('./products/products.module').then(m => m.ProductsModule)
+    path: 'core/edit', 
+    loadComponent: () => import('./core/core-edit/core-edit.component').then(m => m.CoreEditComponent)
   },
-  
-  // Orders routes
   { 
-    path: 'orders', 
-    loadChildren: () => import('./orders/orders.module').then(m => m.OrdersModule)
-  },
-  
-  // Invoices routes
-  { 
-    path: 'invoices', 
-    loadChildren: () => import('./invoices/invoices.module').then(m => m.InvoicesModule)
-  },
-  
-  // Payments routes
-  { 
-    path: 'payments', 
-    loadChildren: () => import('./payments/payments.module').then(m => m.PaymentsModule)
-  },
-  
-  // Customers routes
-  { 
-    path: 'customers', 
-    loadChildren: () => import('./customers/customers.module').then(m => m.CustomersModule)
-  },
-  
-  // Addresses routes
-  { 
-    path: 'addresses', 
-    loadChildren: () => import('./addresses/addresses.module').then(m => m.AddressesModule)
-  },
-  
-  // Locations routes
-  { 
-    path: 'locations', 
-    loadChildren: () => import('./locations/locations.module').then(m => m.LocationsModule)
-  },
-  
-  // Regions routes
-  { 
-    path: 'regions', 
-    loadChildren: () => import('./regions/regions.module').then(m => m.RegionsModule)
-  },
-  
-  // Countries routes
-  { 
-    path: 'countries', 
-    loadChildren: () => import('./countries/countries.module').then(m => m.CountriesModule)
-  },
-  
-  // Currencies routes
-  { 
-    path: 'currencies', 
-    loadChildren: () => import('./currencies/currencies.module').then(m => m.CurrenciesModule)
-  },
-  
-  // Exchange Rates routes
-  { 
-    path: 'exchange-rates', 
-    loadChildren: () => import('./exchange-rates/exchange-rates.module').then(m => m.ExchangeRatesModule)
+    path: 'core/details', 
+    loadComponent: () => import('./core/core-details/core-details.component').then(m => m.CoreDetailsComponent)
   }
 ];
