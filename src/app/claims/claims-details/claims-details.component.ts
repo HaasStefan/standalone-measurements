@@ -1,12 +1,7 @@
 import { Component } from '@angular/core';
-import { CardComponent } from '../../ui/card/card.component';
-import { ButtonComponent } from '../../ui/button/button.component';
-import { CommonModule } from '@angular/common';
 
 @Component({
   selector: 'app-claims-details',
-  standalone: true,
-  imports: [CommonModule, CardComponent, ButtonComponent],
   templateUrl: './claims-details.component.html',
   styleUrls: ['./claims-details.component.css']
 })
