@@ -1,0 +1,29 @@
+.orders-list {
+  padding: 10px;
+  background: #f8f9fa;
+  border-radius: 6px;
+}
+
+.order-item {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.order-total {
+  margin-left: auto;
+  font-weight: 600;
+  color: #27ae60;
+}
+
+.nested-component {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #dee2e6;
+}
+
+.nested-component h4 {
+  margin-bottom: 0.75rem;
+  color: #495057;
+  font-size: 0.95rem;
+}

@@ -1,0 +1,21 @@
+<div class="orders-list">
+  <app-card title="Orders" subtitle="Order management">
+    <app-filter placeholder="Search orders..." (searchChange)="onSearch($event)"></app-filter>
+    
+    <app-list [items]="filteredOrders">
+      <ng-template #itemTemplate let-order>
+        <div class="order-item">
+          <strong>{{ order.orderNumber }}</strong>
+          <span>{{ order.customer }}</span>
+          <span class="order-total">${{ order.total }}</span>
+        </div>
+      </ng-template>
+    </app-list>
+    
+    <!-- Reference InvoicesListComponent from Invoices module -->
+    <div class="nested-component">
+      <h4>Related Invoices</h4>
+      <app-invoices-list></app-invoices-list>
+    </div>
+  </app-card>
+</div>

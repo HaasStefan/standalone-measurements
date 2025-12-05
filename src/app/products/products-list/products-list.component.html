@@ -1,0 +1,30 @@
+<div class="products-list">
+  <app-card title="Products" subtitle="Manage product inventory">
+    <div class="actions">
+      <app-button variant="primary" (btnClick)="addProduct()">Add Product</app-button>
+    </div>
+    
+    <app-filter placeholder="Search products..." (searchChange)="onSearch($event)"></app-filter>
+    
+    <app-list [items]="filteredProducts" (itemClick)="onProductClick($event)">
+      <ng-template #itemTemplate let-product>
+        <div class="product-item">
+          <div class="product-info">
+            <strong>{{ product.name }}</strong>
+            <span class="product-category">{{ product.category }}</span>
+          </div>
+          <div class="product-meta">
+            <span class="product-price">${{ product.price }}</span>
+            <span class="product-stock">Stock: {{ product.stock }}</span>
+          </div>
+        </div>
+      </ng-template>
+    </app-list>
+    
+    <!-- Reference OrdersListComponent from Orders module -->
+    <div class="nested-component">
+      <h3>Related Orders</h3>
+      <app-orders-list></app-orders-list>
+    </div>
+  </app-card>
+</div>

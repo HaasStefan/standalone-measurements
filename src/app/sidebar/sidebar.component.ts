@@ -27,6 +27,21 @@ export class SidebarComponent {
       { path: '/core/list', label: 'List' },
       { path: '/core/edit', label: 'Edit' },
       { path: '/core/details', label: 'Details' }
+    ]},
+    { path: '/products', label: 'Products', icon: '📦', children: [
+      { path: '/products/list', label: 'List' }
+    ]},
+    { path: '/orders', label: 'Orders', icon: '🛒', children: [
+      { path: '/orders/list', label: 'List' }
+    ]},
+    { path: '/invoices', label: 'Invoices', icon: '📑', children: [
+      { path: '/invoices/list', label: 'List' }
+    ]},
+    { path: '/payments', label: 'Payments', icon: '💳', children: [
+      { path: '/payments/list', label: 'List' }
+    ]},
+    { path: '/customers', label: 'Customers', icon: '👤', children: [
+      { path: '/customers/list', label: 'List' }
     ]}
   ];
 
